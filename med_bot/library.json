@@ -1,0 +1,2206 @@
+{
+  "Year 1": {
+    "Term 1": {
+      "Block 1": {
+        "Pathology": {
+          "📖 Lectures": {
+            "Introduction of Pathology": {
+              "pdf": "BQACAgQAAxkBAAIHSGoHssFAzgszexfjXyOJbxL38xxOAALRFgACQmFoUKoye5BAs6RBOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIHR2oHssF6LXUQu9v__3xcrlJDyBCAAAL0EwACqeqwUjRALXQk1xKeOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIHRmoHssHnSeo9AalbUzhqU4gx4EfKAALHHAACpFcoU3XHJ5Sn5AFiOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Biochemistry": {
+          "📖 Lectures": {
+            "Carbohydrates": {
+              "pdf": "BQACAgQAAxkBAAIHVmoHsuYPXZFnhb5RSIToXolN6ehmAAKUGgACJaH5UoBH1sllT90IOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHV2oHsuaRisNUzjFm9NWkgDeQb4TWAAKJGgACJaH5UiFFgDOvv009OwQ"
+              ]
+            },
+            "Lipids": {
+              "pdf": "BQACAgQAAxkBAAIHW2oHsua_CLXEmUwAAcGgjpF1W8kDGQAC4hgAAqagUFN-pMHm_jdmLTsE",
+              "videos": [],
+              "audios": []
+            },
+            "Amino Acids": {
+              "pdf": "BQACAgQAAxkBAAIHYmoHsuaTzzaER4hmfLk4jRbOaS67AALiFwAC1IuJU3FxaRWf4xXtOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHYGoHsuZ7qNy4R8qakadumsGBCHEjAALCGgACFP-AU5bdzMH_Is7VOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab 1": {
+              "pdf": "BQACAgQAAxkBAAIHU2oHsuZqmuDoZqZz_ldpSOpwa8dTAAJEFwACJaHxUpp522zDU3vROwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHVGoHsuYtsRFPgdeR0lGPeb2-yp5HAAKrGgACJaH5Utn8IhGDjNKFOwQ"
+              ]
+            },
+            "Pre Lab 2": {
+              "pdf": "BQACAgQAAxkBAAIHXWoHsubi_RXpRkA-Cg0K3J974MTBAAL-GQACWd55U-duiJ2Lw3kmOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHXmoHsuYTPvISayYAAddi-4CvK753SQACch8AAhuyeVM9mDB1bIhVVTsE"
+              ]
+            }
+          }
+        },
+        "Physiology": {
+          "📖 Lectures": {
+            "Physiology Lecture 1": {
+              "pdf": "BQACAgQAAxkBAAIHgmoHsxLIPEF5Ai0RRpe8s5D61zWBAAK7GAAC5BOwUxqlavIFD7guOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIHfWoHsxLmtPZVPjVnz8bb4ncKlpR6AALvDgAC-264Ufc1v4C-31yxOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIHf2oHsxLMb37l34QaQnTHD6mgGeuuAALFGgACFP-AU1glEf563P2JOwQ",
+                "CQACAgQAAxkBAAIHgWoHsxIJEW5UzDD-UmnGfWYFAAHRWAACBR4AAoo_uVOuH3ny2m__ODsE"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Physiology Lab 1": {
+              "pdf": "BQACAgQAAxkBAAIHemoHsxJr7kULu4_jncF4hqImJaIeAAI8GgACbwjhUphCpN4fLJGYOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHe2oHsxLkOM1oxF3dmfAHZV3UBSHHAALdGwACcE3gUoH3bxDwt44wOwQ"
+              ]
+            }
+          }
+        },
+        "Pharmacology": {
+          "📖 Lectures": {
+            "Introduction to Pharmacology": {
+              "pdf": "BQACAgQAAxkBAAIHk2oHsykhAqVrv7g5ECAmFo30Ccw0AAK7HQACZL7pUrDoqIEta4rtOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIHlWoHsylyatAfH5w9w71LgGvwrcj3AAIOFAACqeqwUpi8FqP8b-6nOwQ",
+                "BAACAgQAAxkBAAIHlmoHsykpVQXshnXQyMwAAXLPnHHxQgACDxQAAqnqsFIe_sOyLFUkajsE",
+                "BAACAgQAAxkBAAIHl2oHsykoddNLzkHCjHBdNDLtCIKwAAIRFAACqeqwUhZyCZaf0hkROwQ"
+              ],
+              "audios": [
+                "AwACAgQAAxkBAAIHlGoHsynSej1cup3K4kfYFsbqeeNEAAKIGwACWdnoUtX9VSGDOBpQOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Community": {
+          "📖 Lectures": {
+            "Introduction": {
+              "pdf": "BQACAgQAAxkBAAIHpWoHs0BoBrOOeZWX-j7__FI4_d34AALpEwACqeqwUn4-n6iKhgTSOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHpmoHs0Bk8r2j_lYGrcPQ5aonvQ0IAAK1GwACWdnoUtzJdVm5LaKnOwQ"
+              ]
+            },
+            "Levels of Preventions": {
+              "pdf": "BQACAgQAAxkBAAIHqGoHs0A5In-w74IGtWQrprK9np9TAAKrGAAC6-IxUw1u8VZnQoJmOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHqWoHs0BpJpLdrP7peF2uRRWvr0dBAAKYGQACPKExU4VnOtNVTEIMOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Microbiology": {
+          "📖 Lectures": {
+            "Introduction": {
+              "pdf": "BQACAgQAAxkBAAIHtmoHs2SVV6U9nI1Kri5phGyPyK9gAALeEgAC5hMoUAqz4l5AVksWOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHpmoHs0Bk8r2j_lYGrcPQ5aonvQ0IAAK1GwACWdnoUtzJdVm5LaKnOwQ",
+                "CQACAgQAAxkBAAIHtWoHs2RtkjjFfppGFRytz5jYMDvMAAInHQACgFboUhk2XI7aEFlgOwQ"
+              ]
+            },
+            "Lecture 2": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHwmoHs3F_rOpftAsmpnyQxRs44BFeAALFGAACJ0GhU33Eulxzda4SOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab": {
+              "pdf": "BQACAgQAAxkBAAIHuGoHs2R0ydtMJkDCiE7kTF_qOazwAAKUGgACFP-AU9mh--PEJcsbOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHuWoHs2Ts34aQGGlB5-hi7-jSb8vrAAKbGgACFP-AU8GJQiErjpqiOwQ"
+              ]
+            }
+          }
+        },
+        "Parasitology": {
+          "📖 Lectures": {
+            "Introduction": {
+              "pdf": "BQACAgQAAxkBAAIHyWoHs4epFQ8GHyWYo-zEQkeN3tdlAAJ8EQACnMVIUjZVnooYefjaOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHymoHs4e3y3ibn8bjpqJL9eDRO7v2AAKuGwACWdnoUiGQl5fECrdEOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Microscopes": {
+              "pdf": "BQACAgQAAxkBAAIHzWoHs4dKLYQxXEByjn6j_34p6LymAAKwGAAC6-IxU7GKCFBTQGFKOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHzmoHs4e4pdVsi6T09sR4AAFek97IWgACwRkAAjyhMVOt3cojnZiORzsE"
+              ]
+            }
+          }
+        },
+        "Histology": {
+          "📖 Lectures": {
+            "Introduction": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIH2moHs87E0IiUtiRTSKmNfA1a7X9zAAKhGgACJaH5Uu7emXu2azyPOwQ"
+              ]
+            },
+            "Stains & Staining": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIH7WoHs-eEH4LN6QABidw5zd2Cen4nRAACJR4AAngtaFOdzV3QcWp1LzsE",
+                "CQACAgQAAxkBAAIH3GoHs85Mh_05TqIUbrzCOWZIliOeAAJ_IAACXb0hUx1KPb0v2-MtOwQ"
+              ]
+            },
+            "Karyotype & Chromosome Staining": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIH3moHs8691yaaAogag-26__uE5mH9AAKiHQACBscgUzFG-gMsCO2QOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab 1": {
+              "pdf": "BQACAgQAAxkBAAIH4WoHs87UtLpJeGYz5HRwz4Zg8t2gAAKCGQACG7JxU-xHQGKRCbANOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIH4GoHs85hs9OrHYQXBVZfeZHkbt_aAAIPHQACWd5xUznWR84kJLj8OwQ"
+              ]
+            }
+          }
+        },
+        "Anatomy": {
+          "📖 Lectures": {
+            "Introduction": {
+              "pdf": "BQACAgQAAxkBAAIIEmoHtFTZNBhPq8OOzXxdnx5iYMcyAAILIgACY6LwUrBojBCTPvAfOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIIEWoHtFTyK4ZSIIWZUGaHOmpnJuD8AAL_HAACgFboUtyed0K3REwgOwQ"
+              ]
+            },
+            "Skeleton": {
+              "pdf": "BQACAgQAAxkBAAIIFGoHtFRgEoMgiadAx6S3NNIPkMt3AAJFFwACJaHxUso5i3A_zMwYOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIIFWoHtFSXI8u4mk_0X4Fo8YhVifdyAALvGgACJaH5Up_HVPfvmFNjOwQ"
+              ]
+            },
+            "Joints": {
+              "pdf": "BQACAgQAAxkBAAIIG2oHtFSq0acswkHKD8sAAeIdO9mb_AACXhkAAhuycVMUQxrc8OgY2DsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIIGmoHtFQ-fYqoWo8FgV93637ofGjaAAIBHQACWd5xU9mC4emJMkmpOwQ"
+              ]
+            },
+            "Muscles & Blood Vessels": {
+              "pdf": "BQACAgQAAxkBAAIIImoHtFSgOLeNUqPLpgl-7HDhKcfLAAL0FwAC1IuJU4Zty3VofBYwOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIIIWoHtFQHzSTktIpvXhn-MSDdphvKAALPGgACFP-AU58b1JZYujigOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Lab 1": {
+              "pdf": "BQACAgQAAxkBAAIIGGoHtFTUwgrQTiS8fj6eiC7SwzFXAAJHHQACiXUoU7I5-1OmR1gROwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIIF2oHtFSATK9CUTCkOmIhzDQ8FpRTAALMHAACpFcoU6VMszGGA5VWOwQ"
+              ]
+            },
+            "Lab 2": {
+              "pdf": "BQACAgQAAxkBAAIIHmoHtFRF_Fs0f5R6dyxw5VFU601DAAKAGQACG7JxU95LHuF9MFxEOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIIHWoHtFTrUas3gIpxcQPjepf1nymQAAJ-GQACG7JxU06NMV5GoYFAOwQ"
+              ]
+            },
+            "Lab 3": {
+              "pdf": "BQACAgQAAxkBAAIIJGoHtFTQ786MJTwIFKu758HeTbHfAAKsGgACL-ShU00uW7wzuKsPOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIIJ2oHtFQS4PgMuLMumlbJvT6Mi-PkAAKMHgACab24UwthrmefZwu4OwQ"
+              ]
+            }
+          }
+        },
+        "Family": {
+          "📖 Lectures": {
+            "Lecture 1 Introduction": {
+              "pdf": "BQACAgQAAxkBAAIITmoHtIE8FYxVZ-hbO88iagXnhYUOAAMdAAJkvulSfl1hgHIvPWo7BA",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIIT2oHtIG8mhyKpL_-JxcTjvNexa6mAAJQGwACWdnoUtyV6aAKOhxyOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        }
+      },
+      "Block 2": {
+        "Pathology": {
+          "📖 Lectures": {
+            "Cell Injury": {
+              "pdf": "BQACAgQAAxkBAAIGEWoHsSzdPWwCiYmXfsI5rYrxd6LEAAKrGwACvtiQUOiYBQmzeaZ2OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGEGoHsSx-tCKvxoAahRTqkqBgNGf3AAKhKwACu8FoUHvyt6hdLCPgOwQ"
+              ]
+            },
+            "Irreversible Cell Injury": {
+              "pdf": "BQACAgQAAxkBAAIGFGoHsSzVjIs4W2ehv7hPcxAkE2NoAALZHgACwgaxUN_KV4JVkG7TOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGE2oHsSzp842KecowaCi_JtStnrKDAAJUGQACHnixUPyRBtyq5jBxOwQ",
+                "BQACAgQAAxkBAAIGHWoHsSwjh9O4k7oztwRsIG7YifCUAAI4GQACLT_5UPR9D7GlzXb6OwQ"
+              ]
+            },
+            "Cellular Accumulation & Deposits": {
+              "pdf": "BQACAgQAAxkBAAIGIGoHsSx2tGI5Fu61Jq-M34nR2f7WAAJBHgAC3LkBUenq-uXjOR_XOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGH2oHsSxkRCHMO2UVJ1HST1iQuhPUAAIBGgACO4f4UNfe0eKC4CMlOwQ",
+                "CQACAgQAAxkBAAIGIWoHsSyTKTNRfPgRSpbHl3CnHdJ1AAJGGwACfH1JUSvoZEwZcpReOwQ"
+              ]
+            },
+            "Skin Lesions": {
+              "pdf": "BQACAgQAAxkBAAIGJGoHsSyn0oq025m1-8jnQWiPP-ZeAAKkIAACvKlAUf667qHcMyIIOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGI2oHsSwZ_EcF0axDZ0I3FxwIeSPOAAJIGwACfH1JUTIXHt63GURyOwQ"
+              ]
+            },
+            "Pathology Revision": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGKmoHsSwhE-DsuKC3dUCS7oqmiCcBAAJ1HAAC7pLxUYDACIGt2WUKOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Cell Injury 1": {
+              "pdf": "BQACAgQAAxkBAAIGF2oHsSze_4thk00TqeT_Uk21PtpWAAJBIAACUozRUC2dMb1x-kmyOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGFmoHsSyy5A2_bwz0zdZkWwKiFXPJAAKEGQACTpHRUDD4H0rt19-TOwQ"
+              ]
+            },
+            "Cell Injury 2": {
+              "pdf": "BQACAgQAAxkBAAIGGmoHsSwPZVDpYLSZ9yPgBZ_yYo55AAJCIAACUozRUAwJjeBzH-PWOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGGWoHsSzz3CcRz8wEnrTNqawXg5MAA4YZAAJOkdFQyfIOxnnr_dk7BA",
+                "CQACAgQAAxkBAAIGG2oHsSzyHpEIB2AXtCGh3wN6Y3YkAAMaAAI7h_hQvqVtCQMMYLg7BA"
+              ]
+            },
+            "Revision Pre Lab Pathology": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGJmoHsSwiD3UL1O4sBlOWIbzSkFY-AALDGgACYF54UWMrJ7kCrGqZOwQ"
+              ]
+            },
+            "Pathology Lab Slides": {
+              "pdf": "BQACAgQAAxkBAAIGKGoHsSzlbw0eMJT-YkZQELwNdaCuAALCGwACa354Ud_0gquEKlsKOwQ",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Biochemistry": {
+          "📖 Lectures": {
+            "Cell Membrane": {
+              "pdf": "BQACAgQAAxkBAAIGT2oHsVRWepGtbf8gtiizAVA0HjzjAAIhHQACnHiAUMThNT2ccKUxOwQ",
+              "videos": [],
+              "audios": []
+            },
+            "Enzymes": {
+              "pdf": "BQACAgQAAxkBAAIGVmoHsVRQVAkXClmke_o7NT1IdkEIAAL8HAACyJKwUMujwhP0IXEgOwQ",
+              "videos": [],
+              "audios": []
+            },
+            "Glycolysis": {
+              "pdf": "BQACAgQAAxkBAAIGXGoHsVTfT9LMsefQ0p5e1o3P5YGjAAICGgACO4f4UApRrvkKlBA9OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGW2oHsVSE2kt7xYwMuhv3ggQagNn8AAL9GQACO4f4ULMrrF2KnpfGOwQ"
+              ]
+            },
+            "Energy Yield & Krebs Cycle": {
+              "pdf": "BQACAgQAAxkBAAIGX2oHsVQ1gFH9rBtwC6XfIF8R4_JFAAK-IAAC1-FJUYPURyO2o3mjOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGXmoHsVRgiyXXb-BWrjW4mrWvTSvtAAJJGwACfH1JUSgXFFPCusN0OwQ"
+              ]
+            },
+            "Gluconeogenesis": {
+              "pdf": "BQACAgQAAxkBAAIGYmoHsVSDlXEpUg-yokkpZPy-_tSNAALKGQAC6EeRURtajyKWin_XOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGYWoHsVRFK1geuPrJqu7-_RjtiwmzAAK1GQAC6EeRURwIR_2ZuLq_OwQ"
+              ]
+            },
+            "Glycogen Metabolism": {
+              "pdf": "BQACAgQAAxkBAAIGZWoHsVSIly7gjmfQY1iriPYOjurIAALNGQAC6EeRURMQlyuFFcIMOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGZGoHsVQquRbop_K7nNWr0r2QE-dZAAK2GQAC6EeRUcJV7SLRC-2EOwQ"
+              ]
+            },
+            "Biochemistry Revision": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGZ2oHsVTevu7HEN43HIvlUwZBfzIEAAJAGwACeDqoUcSfFrCJyoblOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab Biochemistry": {
+              "pdf": "BQACAgQAAxkBAAIGU2oHsVRmrTvNqrJxtMxrP5yHk__SAAK3HAACX2uhUJHny3UEzZs3OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGUWoHsVSLEwb84KBh8IWrgVHoxvjHAAKdHAACX2uhUFVENZh8OrxYOwQ"
+              ]
+            },
+            "Blood Glucose": {
+              "pdf": "BQACAgQAAxkBAAIGWWoHsVTjfoMAAf-0ksrUjbVCJT3ntAACwR4AAubN4VAvzVLs8ScNxjsE",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIGWGoHsVRNdXk10BAE6vp17M4gXjcfAAJ1HQACyMLZUAlDtsIHh5OPOwQ"
+              ]
+            }
+          }
+        },
+        "Physiology": {
+          "📖 Lectures": {
+            "Homeostasis": {
+              "pdf": "BQACAgQAAxkBAAIF3WoHsPWtGu6bID4Ow8BOhg6gniOFAAImGgACepRgUPU3Bg0_1eTEOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIF3moHsPXmgCPDrVl0jjqGPz4QMLLdAAJmKwACu8FoUNtt_N-nMns6OwQ"
+              ]
+            },
+            "Fluids": {
+              "pdf": "BQACAgQAAxkBAAIF4WoHsPUiql8YRcdN9yZxOl6OasSNAALaHgACwgaxUM10Wf0vHorvOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIF4GoHsPUZCRkt3j21xW5miMOfMk2yAAJJGQACHnixUPbV1CayauMDOwQ"
+              ]
+            },
+            "Autonomic Nervous System": {
+              "pdf": "BQACAgQAAxkBAAIF5WoHsPUTniy4JEdPMVqb_5yMpTqMAAKzIAACvKlAUdrfb3UDrMIPOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIF5GoHsPVFe5nvXn9qI6-UMJCgZeUAAx4YAAKNZslSJMr78RwAAXRGOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIF42oHsPVNJGebg2eSHoxgEdj8yStZAAJMGwACfH1JUXmGFUWOGOj9OwQ"
+              ]
+            },
+            "Transport": {
+              "pdf": "BQACAgQAAxkBAAIF7WoHsPW04MjOz9etjsIqha7BP8wnAAKbHgACBsWIUQWV4dfoR7BCOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIF7moHsPUffy_V-kEoGKKKuyqCG8irAAIoGAACjWbJUmwIudYK0iTHOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIF7GoHsPUQ__wZOFbgq83T3nhvviw1AALfHQACRu-RUThdsTPp7PhbOwQ"
+              ]
+            },
+            "Nerve": {
+              "pdf": "BQACAgQAAxkBAAIF8WoHsPVKabrbTen7_J67GGWzf-GJAAIpHgACBsWIUbwIRSLJ2O66OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIF8GoHsPUhHI9DhkW2oYQYDBS6CqF4AAK6GQAC6EeRUckpCKUT_EFbOwQ",
+                "CQACAgQAAxkBAAIF8moHsPV6c_rYQz-2DGQW_3SIUaCRAAK5GQAC6EeRUQda88lc7ngtOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Homeostasis": {
+              "pdf": "BQACAgQAAxkBAAIF6WoHsPUsevdCnH2lp2aDF2Zm-yfLAALFIAACvKlAUbwpgJGYr0LhOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIF52oHsPUlKjWapH2-VjTm4fmW6fLAAAIhGAACjWbRUnLKMoRXFrMvOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIF6GoHsPWuI-ZPAi-IcMT51EIr-IfYAAJKGwACfH1JUVVSq-EvJcwOOwQ"
+              ]
+            }
+          }
+        },
+        "Pharmacology": {
+          "📖 Lectures": {
+            "Introduction to Autonomic": {
+              "pdf": "BQACAgQAAxkBAAIGiWoHsYs0dg7Ep9mszwTjqkuoJ5i8AAIlGgACepRgUPKkylk2B4iiOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIGi2oHsYsRET_xIrFIp_pA0kORMKrDAAJMHwACAu1gUGNSDZ88HVd6OwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIGimoHsYvu_JwDnlt8luu-iyNGOiIJAAKgKwACu8FoUGo9u1eXZjYuOwQ"
+              ]
+            },
+            "Parasympathomimetics": {
+              "pdf": "BQACAgQAAxkBAAIGj2oHsYux-JyVeL8LWzaqHSmCBNdkAAKJIgACbvCIUPMiOwTHa1zVOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGjWoHsYuIUHCvhUrRZMT5fsi3MyawAAJOGQACHnixUGeV9iRctnJmOwQ"
+              ]
+            },
+            "Parasympatholytics": {
+              "pdf": "BQACAgQAAxkBAAIGkmoHsYujEcAMdG-KmXmpgX--q_dMAALRHwACSNn4UNaKcnYY12ytOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGkWoHsYs6babxcar8l3xXsGGc_fB5AAIFIQACHZr5UI79Gvnhyr6NOwQ",
+                "CQACAgQAAxkBAAIGk2oHsYspwJuZESVn953dGRMyoPN1AAKXIAACwun4UJog0l-sXoV2OwQ"
+              ]
+            },
+            "Pharmacology Revision": {
+              "pdf": "BQACAgQAAxkBAAIGmmoHsYt_d2WtKEHd--WP-bEAAYOlBQACPBwAAmameFFlmPg-4C0wwDsE",
+              "videos": [],
+              "audios": []
+            },
+            "Sympathomimetics": {
+              "pdf": "BQACAgQAAxkBAAIGnWoHsYt8dqRd5iANUn2KiwfxGmEQAAKkHgACBsWIUY1RRRhx6ipVOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGnGoHsYvdYVZfR1wXvht3ZZTCCC6QAAK9GQAC6EeRUSxHa6nBh__LOwQ"
+              ]
+            },
+            "Sympatholytics": {
+              "pdf": "BQACAgQAAxkBAAIGoGoHsYtovsdp3KaJ9LcsFRGZ6t-pAAKlHgACBsWIUXwK-7K-AloXOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIGoWoHsYuoobs80iV6Xpc4spn2c5BfAAJnHAAClbRpUSgPn-ssFzANOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIGn2oHsYujTe3OH_oYOXBK3GRg7wnoAALAGQAC6EeRUY3IP90qg9B9OwQ"
+              ]
+            },
+            "Pharmacodynamics": {
+              "pdf": "BQACAgQAAxkBAAIGxWoHsaSjua3KYkPNtBJdHd3vIW1XAAKhHAACe7q4UfGwZg-kDNskOwQ",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab Pharmacology": {
+              "pdf": "BQACAgQAAxkBAAIGmGoHsYvtb-Nm02oyjWZRX6APBNo0AALRGwACIRB4UYHQdG7A_sHGOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGlWoHsYunedbmrSjLAw2QYUlbjWgyAAIVIAAC1-1hUSC21_ytPxEWOwQ",
+                "CQACAgQAAxkBAAIGpGoHsYsfaUgAAe9AYgAB1QQTlJEYAiIAArogAALJ46hRckxtIRo9sis7BA"
+              ]
+            }
+          }
+        },
+        "Community": {
+          "📖 Lectures": {
+            "Environmental Health": {
+              "pdf": "BQACAgQAAxkBAAIGzWoHscpZq79uk2RyQg1feFi4e9A3AAKAHQACVt1hUC3UMIT6A10GOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGzGoHscqYjbmRkx5mH3L88Bbl6xPhAAJ7HQACVt1hUPa9ru1ZQ28oOwQ"
+              ]
+            },
+            "Air Pollution": {
+              "pdf": "BQACAgQAAxkBAAIG0GoHscrjmRR2pzAC2Eu0I2SWaByPAALFHQAC6AGoUPNj_c2Vza70OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIGz2oHscoBrigUqO5Pt2zixqxLlFltAAKeHAACX2uhUAABqA8bLbaDXjsE"
+              ]
+            },
+            "Food Poisoning": {
+              "pdf": "BQACAgQAAxkBAAIG02oHscpzuPGpCRjGfhKfqR49Np_LAAIzGwACYKnxUCp8u5sK63bMOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG0moHscq4UeSWQe4wiS7TbgNsyvJrAAKDGgACvw3wUHXLgg7BtBUUOwQ"
+              ]
+            },
+            "Water Pollution": {
+              "pdf": "BQACAgQAAxkBAAIG1moHscr5qBGVZYGhZ63To9Xrb2zqAAICHAACJsYwUbzToMB8-o5TOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG1WoHscpH8t3MJMNmpyvzP2SvhOsuAAKnHAACauEwUTx7N0zjJgXTOwQ"
+              ]
+            },
+            "Sun Safety": {
+              "pdf": "BQACAgQAAxkBAAIG2WoHscoRo7S_F9mjG8Ku6ZfXvxykAAKWGgACIRB4UTjUNXm2suUDOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG2GoHscp4lhiRf928a-wy_loVghS4AAIvGwACvjB4Uefz4pJHNS4OOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Microbiology": {
+          "📖 Lectures": {
+            "Bacterial Genetics and Variation": {
+              "pdf": "BQACAgQAAxkBAAIHEGoHshGMabCbjyBLeM0S7Pp_F7HFAAJXGQACdh7xUCBbMKEjmCEsOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHEWoHshFEyU_2bMIIT6nCq5RbDFxzAAKYGgACvw3wUFXDsHhxnN1sOwQ"
+              ]
+            },
+            "Overview ON Immune System": {
+              "pdf": "BQACAgQAAxkBAAIHFGoHshHSEWl6MQABGAl5yek7gZ1OagACyRwAAnx9OVHArfuODtQI8jsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHE2oHshEEFSncPFXT2xdnba7kQoyAAALHGgAC3VA4UV4jIWVMK-K9OwQ"
+              ]
+            },
+            "Microbiology Lecture 1 (Dr. Heba)": {
+              "pdf": "BQACAgQAAxkBAAIHG2oHshGselZUyKanNo3jgWWJcrzdAALMHAACOX15USf-mWtKqibwOwQ",
+              "videos": [],
+              "audios": [
+                "AwACAgQAAxkBAAIHGmoHshG2KYJdfzxiTVtKTwRQ5QABKQACyxwAAjl9eVERS8u-ZfTOgDsE"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab": {
+              "pdf": "BQACAgQAAxkBAAIHF2oHshFQg61ndCpbYhppRBOZHwvEAAJ_GgACIRCAUUi_6kWoXx4yOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIHFmoHshGwybBBdAwcEIUMHymFGE0CAAIRGQACVisxUV9226TZYVVJOwQ"
+              ]
+            },
+            "Microbiology Pre Lab": {
+              "pdf": "BQACAgQAAxkBAAIHHWoHshHTI7va8i3f3wEoxQx3gJAXAALiHAACPdkJUpZsMR_WkRqUOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIHHmoHshHtaoy1eSO9p3-81kRg4eVLAAK_HgACoW0IUvpplV6Qm33nOwQ"
+              ],
+              "audios": []
+            }
+          }
+        },
+        "Parasitology": {
+          "📖 Lectures": {
+            "Parasite Introduction and Classification": {
+              "pdf": "BQACAgQAAxkBAAIG72oHseeihusvtNYLAAFsiFYKYfMjgwACgh0AAlbdYVBtH_RZZUP_4DsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG8GoHsed_eO8p5KgUV6otKieyUzANAAKDHQACVt1hUGwyiZQGysRTOwQ"
+              ]
+            },
+            "Parasite Classification": {
+              "pdf": "BQACAgQAAxkBAAIG82oHsedWtb5dFXBh6zON1DO7ELngAALZHQAC6AGoUIISus6gIubEOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG8moHsed3brTYMfPVx1WQM57qF4yxAAKrHAACX2uhUKGFh8gYzjY1OwQ"
+              ]
+            },
+            "Arthropods": {
+              "pdf": "BQACAgQAAxkBAAIG9moHsecpu_yOJMM-141QDXmUd5BsAAIqGwACYKnxUK4PaGpIXjgxOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG9WoHsedB_N1thEhB9HDHnmAnoDUWAAJ5GgACvw3wUNvWyRnH8qLyOwQ"
+              ]
+            },
+            "Parasitology Revision": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG-2oHseeE4ocprSFr001whOqbT6V7AAKSGwAC27C4UVIZu0F713oTOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Man AND Environment": {
+              "pdf": "BQACAgQAAxkBAAIG-WoHsefNt_dEYjTo4vV5WKR6ImpJAAIoGwACYKnxUBbvPVvZG5edOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIG-GoHsefPwEXbBOURNNtfcuUGoN0kAAJ6GgACvw3wUNf9YabFo2rEOwQ"
+              ]
+            }
+          }
+        },
+        "Histology": {
+          "📖 Lectures": {
+            "Cell Cycle": {
+              "pdf": "BQACAgQAAxkBAAIFV2oHr9Nf2K8z16kjgNEWG2yJhRXZAAKsHAACbiBQUKTaMhRlW3JYOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFWGoHr9Maz66KDsQwDig5e5DKec7uAALiGAACXTFQUMayarM-DcU0OwQ"
+              ]
+            },
+            "SKIN": {
+              "pdf": "BQACAgQAAxkBAAIFXGoHr9MqvP0uPUTY22tseNuFPRNTAAK4HQAC6AGgUMVYgmYKfCAcOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFW2oHr9M7hdlC0lhPH9aPocFhzQokAAIzGwACX2uZUDCHnaBPLEszOwQ",
+                "CQACAgQAAxkBAAIFXWoHr9OjPGTagYZTRZhbLhZ3eU83AAIkIgACTA-YUCxRxjk4rbR-OwQ"
+              ]
+            },
+            "Thermoregulation AND Sensation": {
+              "pdf": "BQACAgQAAxkBAAIFYWoHr9OxlvkxOYzKbz5kmZ-S3Mu3AAKqHgAC5s3hUHicDjdZHvNjOwQ",
+              "videos": [],
+              "audios": []
+            },
+            "Specialized Cells": {
+              "pdf": "BQACAgQAAxkBAAIFZGoHr9M-VNM9qod7LAkYcBrj4n4jAAKuGgACJsYoUaJP-DsK6FOnOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFY2oHr9MPHYgztt87sGTk3IfYX0HmAAKmHAACauEwUSlOjOt310X5OwQ"
+              ]
+            },
+            "Neuron": {
+              "pdf": "BQACAgQAAxkBAAIFZ2oHr9NtrUqH5L7DhRQGCdWbZm9kAAItGgACIRB4UWS8ttDTA6R5OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFZmoHr9P5eZUFPHgxh7Z86yE7UmCdAALPGgACYF54UWN7jKXLhHz6OwQ"
+              ]
+            },
+            "Mononuclear Phagocyte System": {
+              "pdf": "BQACAgQAAxkBAAIFbWoHr9Pso43pP71MShT_pAPB7NX9AAKLHQAC4WbIUSf_i9dD2xzQOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFbGoHr9MoD7ggdmIT8WKVKGJy01kJAAJ1HwAC_0LAUYXxKSmTmibqOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab Histology": {
+              "pdf": "BQACAgQAAxkBAAIFamoHr9MR3cg4ZJGeg53mOZEJNYhBAAKAGQACsDnJUadoBzc8KpbLOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFaWoHr9NgyIJesTwBDZ2UcIc3poFVAAKTHwAC_0LAUdDBn2otV7IeOwQ"
+              ]
+            }
+          }
+        },
+        "Anatomy": {
+          "📖 Lectures": {
+            "Nervous System": {
+              "pdf": "BQACAgQAAxkBAAIFj2oHsFJnhA0pyan-LhRniX0Pig6xAAKfHQACbiBQUCwKwzOygJ6COwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFjGoHsFJhsKyLZ4pRhE27b0MLSy8GAALgGAACXTFQUJ-E2-w-osM4OwQ"
+              ]
+            },
+            "GIT": {
+              "pdf": "BQACAgQAAxkBAAIFk2oHsFI6Kj88NA6ZQ69JIGV7oYOaAAJ3HAAC6AGYUIgWBt_wY3m4OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFkWoHsFJGb4mKp3oEkaHdFfhVqiM2AAIxGwACX2uZUKzL0AABsL72vzsE"
+              ]
+            },
+            "Urinary System": {
+              "pdf": "BQACAgQAAxkBAAIFmWoHsFIktigtiGamIkUCnA3Lzyv8AAI0HAACmiQYUcrsSo4ZqP8SOwQ",
+              "videos": [],
+              "audios": []
+            },
+            "Endocrine": {
+              "pdf": "BQACAgQAAxkBAAIFm2oHsFJY-VwyNA0y0o-x3Qdt9-4KAAIzHAACmiQYUSfMywUt-ensOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFnGoHsFLX-5eC2UPziDikS7G70gX4AAJ_HAAC_VwZURkSUMXjqZt-OwQ"
+              ]
+            },
+            "Respiratory": {
+              "pdf": "BQACAgQAAxkBAAIFpGoHsFJybmV4t2jRBb80pxd44O5CAALJGQACIRB4Uc08sRFA69mpOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFo2oHsFIGBIUOiMc7jVySRGv1VvfRAALxGgACvjB4UbBOOj6v2mCbOwQ"
+              ]
+            },
+            "CVS": {
+              "pdf": "BQACAgQAAxkBAAIFqWoHsFJ665pLX9j2akCPTKEykUmMAAKGGwACeDqoUSCh8Gxvn8IEOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFqGoHsFKUHIYxoRTo7CXB6l9wzGltAALDIAACyeOoUWDV2fBf1-SCOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "CNS": {
+              "pdf": "BQACAgQAAxkBAAIFl2oHsFLqEwABbpXxbXE5bPKNP2WU1QACPR0AAubN6VAnXZuavhR-uzsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFlWoHsFKdyywP2Yj3I8zmL28d258lAAINHgACRVPgUBQcIaeuHr7YOwQ"
+              ]
+            },
+            "GIT": {
+              "pdf": "BQACAgQAAxkBAAIFnmoHsFIe7TkAAR_ARiUykNcKDikTYwACExwAAibGMFHjNxh9sJiOSDsE",
+              "videos": [],
+              "audios": []
+            },
+            "Urinary System": {
+              "pdf": "BQACAgQAAxkBAAIFoGoHsFJ6Wz8V5gzrAAHrzbu-Z4VeEgACERwAAibGMFEW4vuI-PJyqTsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFoWoHsFKZuFenzEJZbORuaiZ-I5LDAAKjHAACauEwUdsJJAlYqKssOwQ"
+              ]
+            },
+            "Anatomy Lab": {
+              "pdf": "BQACAgQAAxkBAAIFr2oHsFI9xL8rbWsJnPAI4_-GvnCoAAKvHQAC_ctIUjnFJUz0byyDOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFpmoHsFL3YqEx7EtNlbeEi8eYE2uBAALEGgACYF54UaoY3_NZ0YVZOwQ",
+                "CQACAgQAAxkBAAIFq2oHsFLNTnNrIFi5NULJUVIbIyKiAAL9GwACVNrAUZm55HIP_0zVOwQ"
+              ]
+            },
+            "Endocrine & Reproductive Lab": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIF1GoHsKq3lb7Epz06Yi24XAofOE46AAIcHwACRPZ4UfLVy6FbGqjdOwQ",
+                "CQACAgQAAxkBAAIF1WoHsKo1X5REVy54TuRGXx3w1zG0AAIdHwACRPZ4UV5GAgJneiujOwQ"
+              ]
+            }
+          }
+        },
+        "Family": {
+          "📖 Lectures": {
+            "Development": {
+              "pdf": "BQACAgQAAxkBAAIDLGoHrNVXXMBqurDaaIc4U1HM0SS2AAJ0HAACa754UDBu9oQoOFEYOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDK2oHrNXFeaPRw6YnNIP21KJLAeLQAAJ1GgACsMBpUE0pQEGe0H4YOwQ"
+              ]
+            },
+            "Breastfeeding": {
+              "pdf": "BQACAgQAAxkBAAIDL2oHrNWnc7HvyUVr1IL4Aq2FIM7OAAIJHgACH4mgUfCFHaIzrP37OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDLmoHrNWywAV8EhLZMgOvtnAZWBmxAAJ_GgACsMBpULExDiAaka3dOwQ"
+              ]
+            },
+            "Antenatal Care": {
+              "pdf": "BQACAgQAAxkBAAIDMmoHrNXkVhhS_TtR4KyfJpRF0CPXAAJCEQACmXyQUkKeoV3qh8FrOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDMWoHrNWB9HdjwNRckbm4hRf4yKmrAALXGgACsMBpUApJJPrmFdzuOwQ"
+              ]
+            },
+            "Adolescent Care": {
+              "pdf": "BQACAgQAAxkBAAIDNWoHrNWjEJBWQKquV-SGWmS0R4CrAAJwEgACsEhxUx10Wf0ltUdPOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDNGoHrNXijcFgBG-G-VmSmPO9U-BfAAIeGwACMX2pUDKUbtShuwpDOwQ"
+              ]
+            },
+            "Geriatric Care": {
+              "pdf": "BQACAgQAAxkBAAIDOmoHrNWq0lxgbnZ3pihF3I03JnLqAAKCDwACOETAUf87H0G_1fsmOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDN2oHrNVN4C1rcK0mV8mXO6z7_3JgAAIaHQACnxrxUCOCa3gJqxiAOwQ",
+                "CQACAgQAAxkBAAIDOGoHrNUhW0h_n-PWqBqZ2hxDeahBAAIcHQACnxrxUH9WW0tmq3JzOwQ",
+                "CQACAgQAAxkBAAIDOWoHrNXZw5nS3b1nZgvOxFrpcsx4AAIbHQACnxrxUJDp_S5piHI0OwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        }
+      },
+      "Block 3": {
+        "Pathology": {
+          "📖 Lectures": {},
+          "🔬 Labs": {}
+        },
+        "Biochemistry": {
+          "📖 Lectures": {
+            "Lipogenesis": {
+              "pdf": "BQACAgQAAxkBAAIEbmoHrpUvAWzZ8B1Wmwa_MstWOTwYAAI1GwACqNqwUrS3mGxVLMcSOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIEbWoHrpUw7V0cBD_bH3Y5k3A6jktZAAISEQAC_BHBUV34lZKBePNnOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIEamoHrpUk9geI4jPXQG7jXMvt9dimAAJ-GwACNdipUob5Y6HDj3wrOwQ"
+              ]
+            },
+            "Lipolysis": {
+              "pdf": "BQACAgQAAxkBAAIEdWoHrpUnFQAB7HWq_Ia5ckTitnqOFAACKBEAAvwRwVHFsXfBLKRZrTsE",
+              "videos": [
+                "BAACAgQAAxkBAAIEdmoHrpUPOL2g-auckZ3UCmQD1cWgAAJPHwACR4c4U_1mqhUwPNc9OwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIEdGoHrpVADLCQbYklM5P3ejqyqUfvAAIqHgACRmjoUjmQ8pr-PsnZOwQ"
+              ]
+            },
+            "Ketone Bodies": {
+              "pdf": "BQACAgQAAxkBAAIEeWoHrpWYt3vJ7ZN-MZFcbpoTdEJzAAJGEQAC_BHBUZs_9Uv8IEHoOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEeGoHrpWlM66W24IRcC4EnBp-hRpQAAIRHgACRmjoUolI4FvBvsRHOwQ"
+              ]
+            },
+            "Vitamins": {
+              "pdf": "BQACAgQAAxkBAAIEf2oHrpUFezd-2RGfI0Sk5uYbgb7-AALtEAAC_BHBUZioCGaHnTJ4OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEfmoHrpVXAAHy-_Ffhrr--LL8yCjeIwAC2R0AAgPbMFObBj6rrDAcBTsE"
+              ]
+            },
+            "Biochemistry MCQs": {
+              "pdf": "BQACAgQAAxkBAAIEgWoHrpXNFWXJrd4KxgABgovLHFyu-AACXyQAAn6fQFMQud_hd8mWETsE",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Lipid Profile": {
+              "pdf": "BQACAgQAAxkBAAIEcmoHrpVPZbMHw_KaijEDaYGZ5UDBAAK3GwACVc3QUp7GTLbAmP-wOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEcWoHrpXwrQN7CAEb1NoWF_77xvEaAAKyGQAC2KfZUuJeKvNfSwmMOwQ"
+              ]
+            },
+            "Biochemistry Lab": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEfGoHrpWn1YWcKiq8V5nZAAHpyNPkRgACNBwAAh2NKVMR7ZoMM2lPwzsE"
+              ]
+            }
+          }
+        },
+        "Physiology": {
+          "📖 Lectures": {
+            "Temp Regulation": {
+              "pdf": "BQACAgQAAxkBAAIE62oHrwqzelTL6M4oY2MCRfpQT6xFAAI3IAACMOaxUhBrRx4UOVjOOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIE6moHrwryzyWBVPWRCT12eSC7aSMOAALgFQACResQU23DBWNdN8SYOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIE6WoHrwo2XnmYXZTGYHDUdev-67f2AAJzHAACNdixUtoydNiibiKnOwQ"
+              ]
+            },
+            "Feeding Versus Fasting": {
+              "pdf": "BQACAgQAAxkBAAIE72oHrwqbrpxB--NOrc6ZqpWlxYVhAAI1IAACMOaxUtSuJK8MKjmvOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIE7moHrwpwUEu55RpHDr92CfOmPsOyAALqFQACResQU9ME8GvJteOqOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIE7WoHrwqqAoRBsS43xRxaxuqev9JlAAJSHAACNdixUv5WDTnWLr8xOwQ"
+              ]
+            },
+            "Energy Balance": {
+              "pdf": "BQACAgQAAxkBAAIE82oHrwrmTT3jwYwTZvGbi6Z6IkvDAALHHAACd6QAAVPMmajud4o4xDsE",
+              "videos": [
+                "BAACAgQAAxkBAAIE8moHrwqggPzNDra4IwABK6LidpAdmQAC5RUAAkXrEFNAXFUB0xEyeTsE"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIE8WoHrwq7TQABTk_-mx_artok_49r1wAC3BsAAjvtAAFTHghIO0mqdE87BA"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Basal Metabolic Rate": {
+              "pdf": "BQACAgQAAxkBAAIE92oHrwq3Dx14cT-IUFzEBexLm1uIAAIYHQACd6QAAVM0a-9Z5hVn7jsE",
+              "videos": [
+                "BAACAgQAAxkBAAIE9moHrwonzVOAHW07RnUjIr0VGk9_AALvFQACResQU07wsc6Pd6brOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIE9WoHrwrmoAr1v0WmoulbDY9aAAHSBgAC2xsAAjvtAAFTKKf39S8-qBs7BA"
+              ]
+            }
+          }
+        },
+        "Pharmacology": {
+          "📖 Lectures": {
+            "Pharmacokinetics": {
+              "pdf": "BQACAgQAAxkBAAIFLGoHr2dxuBMQ0hSLO7OQVXWBNsLbAAIyGwACiTvQUoDXke59WSMoOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIFK2oHr2cn_1PLsSJ--6pdskMAAUyvkAACMBsAAok70FIskxGqMCE1zDsE"
+              ],
+              "audios": []
+            },
+            "Pharmacodynamics": {
+              "pdf": "BQACAgQAAxkBAAIFNGoHr2eeCcsemJoIIGAUP6Fr7JmWAALbGQACW3UpUzasVM54tI1fOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIFMWoHr2fLXKWnJMVjdkp8Yrc0W6I7AAKXJQACDyIgU0tzIq3sjScPOwQ",
+                "BAACAgQAAxkBAAIFMmoHr2cSXfO1Kev21psGKjHGi2SIAAKYJQACDyIgU6D7f1IKkTvAOwQ",
+                "BAACAgQAAxkBAAIFM2oHr2dqDtgP3493nwWeF4Av916cAAKZJQACDyIgUzBUw_iZtr-ROwQ"
+              ],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Pharmacology Pre Lab": {
+              "pdf": "BQACAgQAAxkBAAIFL2oHr2dPFahSX-8FGaxAL7J9METVAAK5GwACVc3QUgP7U-YSwrcUOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFLmoHr2fKHXRAxyUPOWm36tgbYfHQAAJvGAACH1vRUv_RW-uobP-pOwQ"
+              ]
+            }
+          }
+        },
+        "Community": {
+          "📖 Lectures": {
+            "Introduction to Nutrition": {
+              "pdf": "BQACAgQAAxkBAAIEomoHrrye6KogWcz_422g1-elDBx0AAIcGwACTSihUpfClKXC91h-OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEoWoHrryg6EcDhul8XHp2LMHW-W3RAAIgGgACYh-ZUlCabAZb8pusOwQ"
+              ]
+            },
+            "Nutritional Assessment": {
+              "pdf": "BQACAgQAAxkBAAIEpWoHrrxPtze16ywV1E2jGtWOYgKJAAJLHgACdOepUuISfJRTySaIOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEpGoHrrzs_vIGouqSbn265DgjspFfAAJ_GwACNdipUqOPW0X_FM1IOwQ"
+              ]
+            },
+            "Minerals and Major Nutritional Problems": {
+              "pdf": "BQACAgQAAxkBAAIEqGoHrrztmcAreyquad-bLCk7boQIAAIGHAACWFThUmZSvu4z4ekOOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEp2oHrrx6UmZC7OCqZLU1Hxl93KEsAALMGgACOeXoUrqFXBJ57YoNOwQ"
+              ]
+            },
+            "Vitamins": {
+              "pdf": "BQACAgQAAxkBAAIEq2oHrrzzrnr77o9umhx1EqeqeeetAAIXHQACd6QAAVPTnSzaBRGrgDsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEqmoHrrxrbhZwnWr7zjS2VUOZyb5vAALeGwACO-0AAVOAqUFAEVG8-zsE"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Microbiology": {
+          "📖 Lectures": {
+            "Bacterial Nutrition and Metabolism": {
+              "pdf": "BQACAgQAAxkBAAIFD2oHrzDMSpDzaYadoIIZcbauOFFMAAIhGgACekIJU_VNEbmQ0kAaOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIFDmoHrzD9eShlz1Mo_H1qVBpaBP3bAAKNGwAC4fDAUiTECAzL7lN7OwQ"
+              ],
+              "audios": []
+            },
+            "Bacterial Nutrition": {
+              "pdf": "BQACAgQAAxkBAAIFFWoHrzAzlaVchRpb5ejXW8KBipr4AAIwGgACiE4JU6ki_3ZYXHclOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFFGoHrzAgw9TQ_PF6J_wOAmwQY0zpAALHGgAC0qEIU1cGaHxJ4MzvOwQ"
+              ]
+            },
+            "Antimicrobial Chemotherapy": {
+              "pdf": "BQACAgQAAxkBAAIFGGoHrzB8_9hNicn9001EnYzh2sn6AAJ1HAACNDsIU3642KXBTl0FOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIFF2oHrzDJdIqrp_ufatnwV3sgxnHMAAJwHAACNDsIU6UIoaht_3B2OwQ"
+              ],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Nutrition": {
+              "pdf": "BQACAgQAAxkBAAIFEmoHrzCjzbSzJl44_gLXB2Knp_tuAAKHHAACFN_YUvo6EpmjSXl9OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFEWoHrzC6n9-MUGfTUGHi0iOosLWlAAKRHwAC5o3hUlvuQrqH0ND_OwQ"
+              ]
+            }
+          }
+        },
+        "Parasitology": {
+          "📖 Lectures": {
+            "Ascaris": {
+              "pdf": "BQACAgQAAxkBAAIEWmoHrl7VFOpus4i7lR21obhePCAWAAJGGwACTSihUuUw4xuzu8DUOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEWWoHrl45NBHiG6hBGbwfMaujL4cpAAJJGgACYh-ZUg9m42UOYsz2OwQ"
+              ]
+            },
+            "Ancylostoma": {
+              "pdf": "BQACAgQAAxkBAAIEXWoHrl7m_D2xLvf_oTHO_X6fSmfVAAIeGwACqNqwUvSH_4pIbyLtOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEXGoHrl59yz8wJcmBhzlo2y5xAxulAAJ8GwACNdipUoliXgTITq-YOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Histology": {
+          "📖 Lectures": {
+            "Cell Membrane": {
+              "pdf": "BQACAgQAAxkBAAIEv2oHrub85DpSPG0yjL6_pokLj2-sAAKGGQACTSipUtGpXaOyboFjOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEvmoHruZJExSrQotcvjP9D758Ow5RAAJ1GgACYh-ZUs_BW-VCWctOOwQ"
+              ]
+            },
+            "Membranous Organelles": {
+              "pdf": "BQACAgQAAxkBAAIExGoHruZf3FUpg1i8PhJCN-lGdnrsAAKHGQACTSipUpPtmY7ZOrYiOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIEwmoHruaKr8CvWdnYAAGCZyoY0T0hiQACRBsAAlXN0FJyalSPcirJTzsE"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIEwWoHruYj0zvHwAX89__5_dEEu_4OAAJxGgACYh-ZUkZBDlRtkHzGOwQ"
+              ]
+            },
+            "Non-membranous Organelles": {
+              "pdf": "BQACAgQAAxkBAAIEyWoHrubGfPlHXSoCa-AyQQX_R0drAAL_GgACKdjxUsxsG2sT5x-YOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIExmoHrubTs585ph63QJYfBMz393ysAAL0HQACRmjoUttLXMheC9j-OwQ"
+              ]
+            },
+            "Nucleus and Inclusions": {
+              "pdf": "BQACAgQAAxkBAAIEzGoHruaeFNlYytavEI8GdqmS6hJ8AAL6HQACboYZU150Pi-nBf6tOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIEy2oHruZaFsOFT1PUGLLuMMGd9XAgAAL3HQACboYZU3JsUlPkc8OiOwQ"
+              ],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Histology Pre Lab 1": {
+              "pdf": "BQACAgQAAxkBAAIEz2oHrubEfmHc-KxauFfqL9vzQUn0AAL3GQACHY0xUxdVFSrDMXDlOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIEzmoHruZxkEf5aVjdPniX42fcFvTFAAL0HAAC8UMxU_d8Q7s1tl6SOwQ"
+              ],
+              "audios": []
+            }
+          }
+        },
+        "Anatomy": {
+          "📖 Lectures": {},
+          "🔬 Labs": {}
+        },
+        "Family": {
+          "📖 Lectures": {
+            "Assessment of Nutrition in Children": {
+              "pdf": "BQACAgQAAxkBAAIFR2oHr4T-jMQ3CJuhg1pHeDywcLNTAAI6HwACxuHxUo5SlBkKMGQ9OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFRmoHr4TJRQABT576A1YPJ7WV2mI-jwAC6xoAAjnl6FIlY46h9PVInjsE"
+              ]
+            },
+            "Malnutrition": {
+              "pdf": "BQACAgQAAxkBAAIFSmoHr4Sysraz9zbYmgk18cyIRfvgAAI-HwACxuHxUji2OSPUCsiTOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIFSWoHr4RcXuhxpzyp8mKGkOMBwM3QAAL9GgACOeXoUvF4OoJJRNzUOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        }
+      }
+    },
+    "Term 2": {
+      "Block 4": {
+        "Pathology": {
+          "📖 Lectures": {
+            "Cell Adaptation": {
+              "pdf": "BQACAgQAAxkBAAIDVGoHrQe_jUeOS0hAteMOt28_ZkaeAAJDHAACjchxUDWPbbYYYGSEOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDUmoHrQfgfZDOzyFRabe6OUQt3FbiAAIlIAACJ8twUF_3Yx9KOF2POwQ"
+              ]
+            },
+            "Developmental Abnormalities of Cell Growth": {
+              "pdf": "BQACAgQAAxkBAAIDWmoHrQfgYGnehJRA3JALHOMocYrmAAKvHAACdgaQUMQ5EO8Xf2whOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDWWoHrQffUtAzTrvR6Pic94ZBc7UYAAJuHAACv1uRUO8CJiMmc-POOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Practical Growth & Development": {
+              "pdf": "BQACAgQAAxkBAAIDV2oHrQelUhvlZh9sqj5uiUjgtq9fAAJBHAACjchxUD7P4rnsaJMbOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDVmoHrQdibS6jJFSUlDs5HDjedT1sAAIsIAACJ8twUCU5aPpN-WtcOwQ"
+              ]
+            },
+            "Pathology Lab": {
+              "pdf": "BQACAgQAAxkBAAIDXGoHrQdkGhxmpxWGVtG4SLfAwmOpAAIgLAACcudBUYZtGAccX6hnOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDXWoHrQfmHy9SmnoJtWrekk0SDRb1AAK9GgACuNXIUSpPmPUGcwWnOwQ"
+              ]
+            }
+          }
+        },
+        "Biochemistry": {
+          "📖 Lectures": {
+            "Hormones": {
+              "pdf": "BQACAgQAAxkBAAIC42oHrGVJGtUgEwABAjUCGhTXBXnH4AACKyEAArd4WFAvAwJmIxVFiTsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIC4moHrGX2DeSHtBOCB1Vi0VEbxMa3AAJtHAACjzZZUD3Sd_YwNpYTOwQ"
+              ]
+            },
+            "Protein Structure": {
+              "pdf": "BQACAgQAAxkBAAIC5moHrGWXvIFCk7_d3bklSvd1-UW6AAL_GgACYVlYUIC1wzJjzXm8OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIC5WoHrGVbNG9Ok4woqrb_x9FO22SDAAJeHAACjzZZUC_fI7o3BaHDOwQ"
+              ]
+            },
+            "Nucleic Acid Structure": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "DNA & Replication": {
+              "pdf": "BQACAgQAAxkBAAIC82oHrGVi9BxBoTWpbXRKe9B0T75HAALDKgACcuc5UQlyF1UAAadTmDsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIC8moHrGVA2CvTC55SOoq0URWGwsqkAALPGQACRlI5UXlFVOyx1GVoOwQ"
+              ]
+            },
+            "Genes Transcription": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Translation & Protein Synthesis": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Pre Lab Biochemistry": {
+              "pdf": "BQACAgQAAxkBAAIC7GoHrGWF1P7vSnHspzJ3psFO5E9mAAIXHAACBC3pUBduQXvFj-KbOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIC6GoHrGVb2ca4vSce8NSq15mR06MiAAJ1HAACjzZZUAuzzYBREcIqOwQ",
+                "CQACAgQAAxkBAAIC62oHrGWVi38-xsuTD5WdiySOTWFMAAJ-IwACnxrpUD61q0k200JkOwQ"
+              ]
+            },
+            "Biochemistry Lab": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIC8GoHrGUD2jE3JdhJiwIncpalGcEVAALEGQACRlI5UYGlKFguGq-0OwQ"
+              ]
+            },
+            "Biochemistry Lab 2": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIC-moHrGWDdcts-LusgTvqPeToeSuXAAIkHAACNGOBURXLSMgO2172OwQ"
+              ]
+            }
+          }
+        },
+        "Physiology": {
+          "📖 Lectures": {
+            "Female Sex Cycles": {
+              "pdf": "BQACAgQAAxkBAAIEIGoHrftON3RVSQtm_WnHbI9v35_hAAKmGwACKNXwUGU_PhiK1jO1OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEH2oHrfvjw8A6QtaV4Xx4x1fdFgtGAAJ8IwACnxrpUD9AuE0zW1voOwQ"
+              ]
+            },
+            "Hormonal Factors in Pregnancy": {
+              "pdf": "BQACAgQAAxkBAAIEJmoHrfslCD6TKbHdDrYhrOk1pw7VAAJNHgAC5R1AUTpP7C7fCIfXOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEJWoHrftt7EHpzjdgD_w6jY06KeFAAAJYGwACgVFAUZJboYzTSBesOwQ"
+              ]
+            },
+            "Labor & Placenta": {
+              "pdf": "BQACAgQAAxkBAAIEKWoHrfui9ZdWYXx3jlPxk1svUdXPAAJMHgAC5R1AUTphayffBEwMOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEKGoHrfuwYK19oGluubHILW2tkCyGAAJUGwACgVFAUbwcRmbAq6caOwQ",
+                "CQACAgQAAxkBAAIEK2oHrfvxD4AWirgz3e0KwDYnO4tSAAKgGwACNGOBURVTu0jwF-3UOwQ"
+              ]
+            },
+            "Puberty and Menopause": {
+              "pdf": "BQACAgQAAxkBAAIEL2oHrftSOlGpdSjn_sIQwwwXdqP_AAKXHwACLCOBUYwf0jmE2XUpOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIELmoHrfvXrptkfxE52irtYTLWdR8UAAKhGwACNGOBUQPwnJdDUTt-OwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Male Reproductive System": {
+              "pdf": "BQACAgQAAxkBAAIEI2oHrftkN0tUzFwKEHVInGC7E4MRAAKOHQACN_QgURS4QBK2W0FaOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEImoHrftB7f-35Nruo7vaGJRJjrEnAAJ7HQACDnYhUeaMM1ExivdfOwQ"
+              ]
+            }
+          }
+        },
+        "Pharmacology": {
+          "📖 Lectures": {
+            "Pediatric and Geriatric": {
+              "pdf": "BQACAgQAAxkBAAIETGoHrhN7dO8Vqge1dTTDb-t5MoPwAAJHHgACcs4QUQIrKlEHws3eOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIES2oHrhOxQNgIbpJPM9CYJG0fu77HAAKfHgACN_QYUSJXApEQUzqLOwQ"
+              ],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Drug & Pregnancy": {
+              "pdf": "BQACAgQAAxkBAAIESWoHrhM-c055o82-LhUs24GN19UvAAJAHAACjchxUKi_PjheV0AbOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIESGoHrhPeMz34lgpC2vFg2F40qgE3AAIoIAACJ8twUCozum5rAkjNOwQ"
+              ]
+            }
+          }
+        },
+        "Community": {
+          "📖 Lectures": {
+            "Breastfeeding": {
+              "pdf": "BQACAgQAAxkBAAID92oHrc8dx3JMLmBibB1OdG_ai5feAALdJAACAawBUcTYmdNiDLM8OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID9moHrc9v1pr0w2b9pzcOzFMWJxVJAALgJAACnfMAAVG3LimXkRPUmDsE"
+              ]
+            },
+            "Childhood and School Health": {
+              "pdf": "BQACAgQAAxkBAAID-moHrc9AIV6MUiE2oM16no5QkzpCAALeJAACAawBUavwDsnmERRWOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID-WoHrc-qG-Yv7ZJtJS_EINZTeTMRAALhJAACnfMAAVEw34IfS8abSzsE"
+              ]
+            },
+            "DPT": {
+              "pdf": "BQACAgQAAxkBAAID_WoHrc8Gm8RR1qbaalwQRznS8UpHAALfJAACAawBUVZAzQABZ3satTsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID_GoHrc9wegFK2he7gNydgdFhTnpbAALiJAACnfMAAVHoeMbKE5SWAAE7BA"
+              ]
+            },
+            "Elderly Health": {
+              "pdf": "BQACAgQAAxkBAAIEAAFqB63PO6PFbUFnmJZq9cyMwBXRyAACLx4AAuUdQFE4drYwByn28DsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID_2oHrc8sKryTt3iv1I_VjXTrgmiDAAI5GwACgVFAUfJExbKbVLA8OwQ"
+              ]
+            },
+            "Surveillance": {
+              "pdf": "BQACAgQAAxkBAAIEA2oHrc9Fk7Z0uTbIxtk0BXrPF2j0AAIwHgAC5R1AUbsngbK-rO9YOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEAmoHrc8eYwoLkBy5Qoa4V2peCn1XAAI7GwACgVFAUURdcPbG7yLuOwQ"
+              ]
+            },
+            "Adolescent Health": {
+              "pdf": "BQACAgQAAxkBAAIEBmoHrc8TcpQr_idUnEBc1jKHPFZDAAIuHgAC5R1AURQ0QMNjcA3rOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIEBWoHrc9eJ2s3eA8OnVmXojpvxt17AAJQGwACgVFAURqiRwMDMe83OwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Microbiology": {
+          "📖 Lectures": {
+            "Growth & Development": {
+              "pdf": "BQACAgQAAxkBAAID1GoHra0wVsgzKv56VI-t2-Cx1Ag_AAKzHAACAazxUOwk5Gdh8mXEOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID02oHra1aoMrPVki-jurCNfYh5tbrAAIYHQACnxrxULctA8oZi-FbOwQ"
+              ]
+            },
+            "Growth & Development CMI": {
+              "pdf": "BQACAgQAAxkBAAID3WoHra0ClzC_5QwPGbGtZgABb0QEtgACTh4AAuUdQFEgMbgWIAWYIDsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID1moHra07GZ-8mkT-ZhkGyLTsz4RKAAIZHQACnxrxUPKmosJff2CxOwQ",
+                "CQACAgQAAxkBAAID3GoHra1V4Mm6ArjrgVe5CxTxpFnBAAI3GwACgVFAURm86Ub1ekZjOwQ"
+              ]
+            },
+            "Lecture 1 (Prof. Refaat Sadeq)": {
+              "pdf": "",
+              "videos": [
+                "BAACAgQAAxkBAAID2WoHra20QfZBc3aVBVteLlF25bT0AAKvIgACHgn5UMlmbQkTTnwGOwQ",
+                "BAACAgQAAxkBAAID2moHra16PEqC5WdS0XvjbE42nIR0AAKyIgACHgn5UBHC-lnwY5ysOwQ"
+              ],
+              "audios": []
+            },
+            "Humoral Immunity": {
+              "pdf": "BQACAgQAAxkBAAID4GoHra33DnRw52ZYVx_eVtyudLSxAAJMIAAC-9aIUVsU_l2zyZXbOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAID32oHra2iWp9NF2wHKMu7MueTcN4wAAJOIAAC-9aIUR3Oc-FqGFEHOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Parasitology": {
+          "📖 Lectures": {
+            "Toxoplasmosis": {
+              "pdf": "BQACAgQAAxkBAAIDG2oHrLYIDh1fYPcK-sKWJ9mCaPX4AAKpHAACLHxoUP-7SWU5ml0QOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDGmoHrLaqvprg8XSmkF_N29v-1JS3AALeGgACsMBpUKLjNNSLog3IOwQ"
+              ]
+            },
+            "Enterobius Vermicularis": {
+              "pdf": "BQACAgQAAxkBAAIDHmoHrLbSD9xfdhaoATPnIw5CCMsCAAIwHAACjchxUH_4OYCrK2qPOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDHWoHrLZMrR9fMWe9lr5TfMjzxlzLAAINHAAClZVxUGAyRAP_Z__POwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Histology": {
+          "📖 Lectures": {
+            "Nucleic Acids (DNA)": {
+              "pdf": "BQACAgQAAxkBAAIDcmoHrT6P86sCRrT_S2ZGbLM9UqwhAAJWHgACbUWhUDzC3zi_KRUWOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDcWoHrT5JsciPyiI_2qthCNXoPjPOAAJhHgACbUWhUDCJtUGZcPXsOwQ"
+              ]
+            },
+            "Meiosis": {
+              "pdf": "BQACAgQAAxkBAAIDdWoHrT53HpfUo93qSNUI3J8nVnX9AALmHAACOn7pUOvvNmfcfUAaOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDdGoHrT6ffr3m7Wf5gLakwLJWP491AAJXIQACOn7hUCpoIXwD8E8wOwQ"
+              ]
+            },
+            "Female Reproductive System": {
+              "pdf": "BQACAgQAAxkBAAIDeGoHrT74WM4U3SK5NXL-vcrLCDQpAAI2JgACRlIxUYyrSEtGt9uOOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDd2oHrT6reBNkFN-sTFcT3j6xFA_4AAIvJgACRlIxUcPzrudrDLHDOwQ"
+              ]
+            },
+            "Ovary & Mammary Glands": {
+              "pdf": "BQACAgQAAxkBAAIDfmoHrT5BbTMfUfvkmuWd8oM8tRckAALPIAACP4RxUTW0gDNzV74nOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDfWoHrT4Z_iryumSTrZj2qnykb3HuAALUIAACP4RxUdDDsEKmXTY2OwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Karyotype": {
+              "pdf": "BQACAgQAAxkBAAIDe2oHrT5YczySZPNnmeRdZLIph3rdAAIvKwACcuc5UU3SP3kmkgchOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDemoHrT5SaT7cR4SE27-WeK-PZ_JhAAIwJgACRlIxUXp8-k95CXUhOwQ"
+              ]
+            }
+          }
+        },
+        "Anatomy": {
+          "📖 Lectures": {
+            "Introduction to Human Embryology": {
+              "pdf": "BQACAgQAAxkBAAIDlWoHrYOo_Ff1m_2-LFEUU8jpNriIAAIuIAACJ8twUFmpVRlpk86KOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDlGoHrYPWSR8v1AMAAbk92gzJ6VLp4AACNCAAAifLcFDKHS0aCbyWPjsE"
+              ]
+            },
+            "First Week of Pregnancy": {
+              "pdf": "BQACAgQAAxkBAAIDmGoHrYNH-TJWzrqUtUj5lm7kTJ-HAAKOHgACCf-pUIjvzZD1Kv5MOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDl2oHrYOFg1X08RtDFZbXreQAAY8LTwACKhsAAjF9qVDfzbdFdPoO_jsE"
+              ]
+            },
+            "Second Week of Pregnancy": {
+              "pdf": "BQACAgQAAxkBAAIDoGoHrYPCorxPjEZkwcedB744YQO2AAKnGwACKNXwUDl-tyeGMIAVOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDn2oHrYN-hcxHkSA2ylxqI03BhbQ5AAJ4IwACnxrpUFwWz8DxbJcIOwQ"
+              ]
+            },
+            "Third & Fourth Weeks of Pregnancy": {
+              "pdf": "BQACAgQAAxkBAAIDqWoHrYNCiR-K5KdGJ20v9KPYTF5DAAKFHwACl_VhUS7DUK6VWpl9OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDqGoHrYOzw7nYRuc5FptYK_K-ngcgAAJSIQACXzthUS2AAAFbrbgiOjsE"
+              ]
+            },
+            "Fetal Membranes": {
+              "pdf": "BQACAgQAAxkBAAIDrGoHrYPrpDS2JUV781rMgHNiddA-AAKGHwACl_VhUa6hr5-1YH1iOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDq2oHrYN0Y79TCb_7cawe4a-2Zz6oAAJYIQACXzthUSYc_-TvWDlXOwQ"
+              ]
+            },
+            "Twins & Birth Defects": {
+              "pdf": "BQACAgQAAxkBAAIDr2oHrYMc5OGGP9lKFkdIHwg__f8VAAKsHwACLCOBUb_xW5GKLRExOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIDrmoHrYMmy3vOZ5rbXpCRa2-99jWeAAKfGwACNGOBUTE_dh2EoFYnOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Anatomy Lab": {
+              "pdf": "",
+              "videos": [
+                "BAACAgQAAxkBAAIDmmoHrYPlpPHZd0BdoHWlTkhvCrw1AALIHAACB73JULPnmSQ6L_HbOwQ",
+                "BAACAgQAAxkBAAIDm2oHrYNO4x8ccAVnyBR3PzuHitM2AALKHAACB73JUIzM0XZHqIYFOwQ",
+                "BAACAgQAAxkBAAIDnGoHrYOxCjI1IE29dDtwP2ibBcSvAALLHAACB73JUKoRGs3JKZlGOwQ",
+                "BAACAgQAAxkBAAIDnWoHrYPMXvBFiFGfCw4yiOVnslLEAALMHAACB73JUNySxUs_GpsKOwQ",
+                "BAACAgQAAxkBAAIDomoHrYPHCp2eg1OkrNps5mW28ATFAALzHgACSzbwUCitFdvfQ0L4OwQ",
+                "BAACAgQAAxkBAAIDo2oHrYOa28romLC7UqioX22etedwAAL0HgACSzbwULbCxTGFgyunOwQ"
+              ],
+              "audios": []
+            }
+          }
+        }
+      },
+      "Block 5": {
+        "Pathology": {
+          "📖 Lectures": {
+            "Acute Inflammation": {
+              "pdf": "BQACAgQAAxkBAAIBSmoHpmVykmqeaQ2r9Qm1nfgoi8ARAAIsGQACG0VYUnJhuj2llXcFOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBSWoHpmX-EUxjtEhWkgbV1heabrGgAAKaGwACm5pgUoeo6-yaIoslOwQ"
+              ]
+            },
+            "Types of Acute Inflammation": {
+              "pdf": "BQACAgQAAxkBAAIBUGoHpmXpEz9m0zmuh65GqUkfd121AAKmHQAC5h2oUpWIWLTw1BkOOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBT2oHpmW5q1-S6Bd0Y1EvaK3gLIVUAALEGQAC4JioUvg8kDnVDQg2OwQ"
+              ]
+            },
+            "Chronic Inflammation": {
+              "pdf": "BQACAgQAAxkBAAIBVGoHpmVEYDrRmATuL8kUnTa3hsVTAALIHAAClwPxUm0Mj2t9e6REOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBUmoHpmUY6mT5p6SszxOYr7DQCqk0AALBHAAClwPxUrjTJ3Xg4LG6OwQ",
+                "CQACAgQAAxkBAAIBU2oHpmUWC99UPvC0RSkTCCtTyqhwAAK9HAAClwPxUiY0iuA-WhZYOwQ"
+              ]
+            },
+            "Repair": {
+              "pdf": "BQACAgQAAxkBAAIBWGoHpmWSashJ4Skrw2u4qIpp87jHAALiIgACLLpAU3NFu7UN8FeuOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBVmoHpmXUoc-LYpNFpH89nnsXq9-BAALgIgACLLpAU_epoXw4MpWnOwQ",
+                "CQACAgQAAxkBAAIBV2oHpmUL4q4bDsMf8cuiH9hZS3AuAALhIgACLLpAU3ZA_SQo0MpnOwQ"
+              ]
+            },
+            "Circulatory Disturbance": {
+              "pdf": "BQACAgQAAxkBAAIBYGoHpmVZc0r4FI-RY_LiHRUcVMOKAAKkHQAC2RNJUwABnwAB1GhAlQs7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBXmoHpmWLJtAoICP-v82G1GI86wUGAAI5HQACLLpIU2Ekr6YC04EkOwQ",
+                "CQACAgQAAxkBAAIBX2oHpmVO12j6ryFPUxDrYzPoKMOgAAI6HQACLLpIU2EYtMuZZwhcOwQ"
+              ]
+            },
+            "Neoplasia": {
+              "pdf": "BQACAgQAAxkBAAIBbWoHpmVYto6SfvNF65YBxeZeOsU5AALMHAACmbqAUzhFUEvmOf6AOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBbGoHpmVQSF3Dtz1ZGLA5_f4Jh5MrAAI8GwACI6OJUwSUWEVtCAJyOwQ"
+              ]
+            },
+            "Gangrene": {
+              "pdf": "BQACAgQAAxkBAAIBcGoHpmWUWOkT-pQ6Qs3mshT30qYlAALNHAACmbqAUzODotAY1LkpOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBb2oHpmVLNpblCzDe_lugoYmJKT7xAAJAGwACI6OJUzhCSBJkosOSOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Inflammation": {
+              "pdf": "BQACAgQAAxkBAAIBTWoHpmV5m_IKJr66zEd_Q9qD71AwAAK8HQACy4toUp_zWfYx5HN7OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBTGoHpmVBVi4KBGvUutQEo5UrcpUWAAIuGwACQmRpUmo8tiK5_1c_OwQ"
+              ]
+            },
+            "Inflammation & Repair": {
+              "pdf": "BQACAgQAAxkBAAIBXGoHpmUEf41ziPxcr80zDsPSi5syAAJyHQAC2RNJU48oiM65F74AATsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBWmoHpmUV01ImByyIM8URCtf9rR8_AAIdHQACLLpIU3W2mRE2CjxfOwQ"
+              ]
+            },
+            "Circulatory Disturbances": {
+              "pdf": "BQACAgQAAxkBAAIBY2oHpmVvaoxPrAV8jEf14GoU4BcbAAKlHQAC2RNJU3tAjUw3V95KOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBYmoHpmWNNDEaR_kTbwABLNgtAAEmZNgAAjsdAAIsukhT0dpCahNY5cI7BA"
+              ]
+            },
+            "Pathology Lab 1": {
+              "pdf": "BQACAgQAAxkBAAIBZmoHpmVZr0nfPM0QcIfv5AjJz0hcAAL6HAACLLpIU9mBGd6I2nI2OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBZWoHpmXDhT0Wrr47Xw0WFBd-mNfvAAK7GwAC8OFIU2Tsk_WDhn6eOwQ"
+              ]
+            },
+            "Neoplasia": {
+              "pdf": "BQACAgQAAxkBAAIBamoHpmV0ZV1R-mLnzxwz_mLpt4u9AAKCHAAC3RGhUzjxF02FKMqNOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBaGoHpmWuUqHr0t2lhSp-_sGfU9QTAAJBGwACI6OJUzPX4z6hrUsYOwQ",
+                "CQACAgQAAxkBAAIBaWoHpmWdipO5xxjpVICojJOhYI5wAAJDGwACI6OJUx9FTZiBjBKgOwQ"
+              ]
+            },
+            "Pathology Lab 2": {
+              "pdf": "BQACAgQAAxkBAAIBcmoHpmXfiWND9YCQeltUJfQAAZK3MwACNBsAAiOjiVPld8fuEUSQJzsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBc2oHpmUSwdufLCh8zPTtxLgS_BlzAAJKGwACI6OJU7iHM1yowauqOwQ"
+              ]
+            }
+          }
+        },
+        "Biochemistry": {
+          "📖 Lectures": {
+            "Carcinogens": {
+              "pdf": "BQACAgQAAxkBAANwagedVh2H8AEI44ZdN2UplAteDyUAAggeAAIsgGhSuJj8xD5TuSY7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAANvagedVg75wSYnG63gxBceRm-FP2MAAikbAAJCZGlSfYPkaV27-5o7BA"
+              ]
+            },
+            "Mutations": {
+              "pdf": "BQACAgQAAxkBAANzagedVpRvc-ClHO1d042S-lk0GX4AAoMuAAJoH7BSMv2sdnAsaNE7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAANyagedVvMCyTUKisBw9WDk8sikCIAAAsQZAALgmLBSFziqJ2KkoDk7BA"
+              ]
+            },
+            "Cell Cycle": {
+              "pdf": "BQACAgQAAxkBAAN2agedVuJITPwod3lNWncLAj756nYAAnwuAAJoH7BS0qjaXXh-dfE7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAN1agedVhkck40omFvp27zCoKnH8fkAAsIZAALgmLBSDUgKKc5zlbI7BA"
+              ]
+            },
+            "Dna Repair": {
+              "pdf": "BQACAgQAAxkBAAN8agedVs0y8R4WFm0rAAFShKL44_nQAAL8HgAC82oAAVOlSTuWuXyiyTsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAN7agedVjRJOAUlOvOZ42dGTrTFlA0AApIfAAIrzwFTw_tCB9pr8wM7BA"
+              ]
+            },
+            "Tumor Markers": {
+              "pdf": "BQACAgQAAxkBAAN_agedVtOfhfsNlK7fpU8Dyny-QHoAAqAdAALZE0lTILQZTAfN2Ow7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAN-agedVpRyIkbj6K4tssqVtcf47B0AAjcdAAIsukhT0kSWJ-8yh8E7BA"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "PCR Pre Lab": {
+              "pdf": "BQACAgQAAxkBAAN5agedVkSk8OixHCoTn9GTJ4P_x_4AAoQuAAJoH7BSs1K7XiaHltI7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAN4agedVjwzCgejnoR3IEJ3WyHtzvYAAnMcAAKlb7FS-Ek_4r2L_x87BA"
+              ]
+            },
+            "Tumor Markers Pre Lab": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAOBagedVqH-SFVEjc-5udQoCEdbrCUAAjgdAAIsukhTldMzC3nymiI7BA"
+              ]
+            }
+          }
+        },
+        "Physiology": {
+          "📖 Lectures": {},
+          "🔬 Labs": {}
+        },
+        "Pharmacology": {
+          "📖 Lectures": {
+            "Antibiotics": {
+              "pdf": "BQACAgQAAxkBAAIBqGoHprC9eu-sxTshCdsy6Z0llbSaAALtHQACgzWQUhbWQ86zqKyfOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIBpmoHprB48eoZrrSTNCqZ9DpWNO4-AAI3HgACWrfpU_dkwfksTW3POwQ",
+                "BAACAgQAAxkBAAIBp2oHprAMdNMX_xliBl5zXRchHRUVAAI2HgACWrfpU2GzR8GLxAQBOwQ"
+              ],
+              "audios": [
+                "CQACAgQAAxkBAAIBpWoHprBaC_HCa7W5SkADuFFbziX8AAKlHQACJ-SZUrEO1q3_AAHhezsE"
+              ]
+            },
+            "Analgesics": {
+              "pdf": "BQACAgQAAxkBAAIBrGoHprA3hAz3jdxgMNTA6r79jNSaAALfHgAC82oIU8upvfVwWkzwOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIBqmoHprCvwAXGfC1CoDVLPQ1qg0qBAAKKHQACibORUGcPXPaNdCasOwQ",
+                "BAACAgQAAxkBAAIBq2oHprAD3ZdWxB9RwMGSha_0EJtYAAKLHQACibORUKJvhvd7xXFrOwQ"
+              ],
+              "audios": []
+            },
+            "Anticancer": {
+              "pdf": "BQACAgQAAxkBAAIBr2oHprAg-Kf3UReD_LzxDae3zeSFAALbHgACJisxU1i-X7c7Zn_iOwQ",
+              "videos": [
+                "BAACAgQAAxkBAAIBrmoHprBTixXrqRwmy6lj51xtnTApAAIWGwACQ9IxU9NNn8_Z4PubOwQ"
+              ],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Factors Affecting Drug Actions": {
+              "pdf": "BQACAgQAAxkBAAIBsmoHprBnRta9CUjudZYg3QAB_mqx8QACsBsAAraIUFOrN29ss_bTCDsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBsWoHprB5eWxxiam84nGmwT7fB9SPAAJJHAACe6ZRU6EuPqGVchY9OwQ"
+              ]
+            }
+          }
+        },
+        "Community": {
+          "📖 Lectures": {
+            "Epidemiology of Communicable Diseases": {
+              "pdf": "BQACAgQAAxkBAAOtagejP1X34vBMYuXCZBHekWEb37YAAoUuAAJoH7BSgiA8-C7TpgU7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAOsagejP8ieDJauksUCgpDsu_ooURcAAnAcAAKlb7FSKAG_D7Makcg7BA"
+              ]
+            },
+            "Meningitis": {
+              "pdf": "BQACAgQAAxkBAAOwagejP67WbfXcuPrUantMxgV4JvIAAoYuAAJoH7BSGneFyOehlns7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAOvagejP7DugXuzGpi_B2NMO2EyPrsAAm4cAAKlb7FSMl2itcF_NPg7BA"
+              ]
+            },
+            "Screening": {
+              "pdf": "BQACAgQAAxkBAAO0agejP4cB3assAy3jeyfN87m4i-sAAuceAALzaghThMA3DNNNXYo7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAOyagejP1t88QNWMGGCueF8DDfNkDcAAoQgAAIrzwlTJF45l1PQkD87BA"
+              ]
+            },
+            "Epidemiology OF NCD": {
+              "pdf": "BQACAgQAAxkBAAO3agejPwFhh_wVYAf5O-f7YdENtV4AAiwgAALZE0FTQANIiliPU1A7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAO2agejPzHPVmLeI4BJOF39pJDeNFUAAtsiAAIsukBT7y0JKtG32YA7BA"
+              ]
+            },
+            "Breast Cancer": {
+              "pdf": "BQACAgQAAxkBAAO6agejP7prp_ytikubNJh3o1ewkvYAAl0cAAJIE4lT7yl9wjs-8UU7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAO5agejP0QOfC9FLhQuGxSSfxUBXKkAAi0cAAJ65oFTB6zXpG1s6447BA"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        },
+        "Microbiology": {
+          "📖 Lectures": {
+            "Hypersensitivity Type 1": {
+              "pdf": "BQACAgQAAxkBAAIBAWoHpN0K0NAmwSi_qeZePnv_4WdLAALBHQACy4toUi-gPB6Bp5l1OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBAAFqB6TdPLzMh1gZhU4D92nRrGlvuwACKxsAAkJkaVKhYo6a0R42jzsE"
+              ]
+            },
+            "Immunopathogenesis (Dr. Refaat)": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBA2oHpN3W5HNBz5imkg4f0dHvVQpgAAJTIwACQmR5UiahejEjgWKLOwQ"
+              ]
+            },
+            "Hypersensitivity Type 2": {
+              "pdf": "BQACAgQAAxkBAAIBAWoHpN0K0NAmwSi_qeZePnv_4WdLAALBHQACy4toUi-gPB6Bp5l1OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBBWoHpN16irVpl_xo-11VSjkDsZ1-AAKkHQAC5h2oUrvommTEMlEoOwQ"
+              ]
+            },
+            "Hypersensitivity Type 3": {
+              "pdf": "BQACAgQAAxkBAAIBCWoHpN3iSZ1-pKa2Xs_6ahpBC4pkAAI7GwACMuzhU2RXCDyq9CX_OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBCGoHpN39kd5GLn4NFWClRPDQl2pFAAKiHQAC5h2oUoF2IyTq9BXQOwQ"
+              ]
+            },
+            "Complement System": {
+              "pdf": "BQACAgQAAxkBAAIBC2oHpN1XBTzHj3KovnOsLiEBdPB-AAJqHAACl6ypUtUu7M9BHiX0OwQ",
+              "videos": [],
+              "audios": []
+            },
+            "How Bacterial Pathogens Penetrate Host Defenses": {
+              "pdf": "",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBDWoHpN2zjULIHjgOYmpWpMC9LWVHAAK9HwACo17IUsGNAxLdGyeFOwQ"
+              ]
+            },
+            "Hypersensitivity Type 4": {
+              "pdf": "BQACAgQAAxkBAAIBEGoHpN1kZU0sIs06jD49mg5X4gs8AAL_HgAC82oAAVNjoMBtUckv5zsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBD2oHpN2_cjrLdSp55PXytHxBkpe2AAKTHwACK88BU3TVthEfliazOwQ"
+              ]
+            },
+            "Principles of Bacterial Infections": {
+              "pdf": "BQACAgQAAxkBAAIBE2oHpN2dCeo9vUIYou4kV4uljAZfAAMfAALzagABU5bDFJo75onGOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBEmoHpN2lPdCcLrBM93dBvAGeEaSWAAKUHwACK88BU0b12BGBHEP_OwQ"
+              ]
+            },
+            "Immune System": {
+              "pdf": "BQACAgQAAxkBAAIBF2oHpN0MT87fTItjZ1qaExWb2HdHAAIXHQACLO0QUwJHW1-ymhjQOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBFWoHpN0jIFuZ0H4Pkpw7Y2lM6-MIAAISHQACLO0QU2K7DyXavTc7OwQ"
+              ]
+            },
+            "Antibodies & Antigen-Antibody Reactions": {
+              "pdf": "BQACAgQAAxkBAAIBG2oHpN1bIZKX2A8fPCmaxkHOUPQzAAKNGwACk41xU5PjH5XFbxNsOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBGWoHpN2CO8qA9UiOBZ8JwcEaMldQAAJYJgACd-5wUyCU6Plxe3FxOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Antigen Antibody Reactions": {
+              "pdf": "BQACAgQAAxkBAAIBQGoHpUkspdYn6Eth0DZxPngwjeL5AALOGwACjqgAAVMFUFCcWu9PDzsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBP2oHpUm9oASOlT0XAVRf0_NYlN4gAAKFIAACK88JU1lnqxmyXBsYOwQ"
+              ]
+            }
+          }
+        },
+        "Parasitology": {
+          "📖 Lectures": {
+            "Schistosoma Mansoni": {
+              "pdf": "BQACAgQAAxkBAAICH2oHp0Jh__IrpkfQqKS6WAnouK8WAALHGQACaqT5UmlZtLbfAd-AOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAICHmoHp0I0KwAB9Vhmde3HMt1uf6NjdQACwxwAApcD8VKCkFN4pa7r4jsE"
+              ]
+            },
+            "Host Parasite Interaction": {
+              "pdf": "BQACAgQAAxkBAAICImoHp0IAAVbgMLBy2bAgOJd6UmyxBwACKiAAAtkTQVNuWbV_rOQ65zsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAICIWoHp0KA7XJwBe95LTS4wnJe_jXAAALcIgACLLpAU_4INH6i_suSOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Principles of Disease": {
+              "pdf": "BQACAgQAAxkBAAICJWoHp0KBpdZOe1cpP49VJQQCEDHWAAIrIAAC2RNBU6p3VrdAscCwOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAICJGoHp0ItRGKJ3MVBlCQZFv8PkLmuAALdIgACLLpAU7rOw-B-_PyMOwQ"
+              ]
+            }
+          }
+        },
+        "Histology": {
+          "📖 Lectures": {
+            "Leukocytes": {
+              "pdf": "BQACAgQAAxkBAAIByWoHpvVNB5XItEgvko4cKlLziAjHAALvGQAC4JioUqK0Ewa2v6EmOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBx2oHpvW19qmnJFkVTNxBTiSOzOVlAALQHQACb5ehUqqk7WpS7t8AATsE"
+              ]
+            },
+            "Arterioles & Blood Capillaries": {
+              "pdf": "BQACAgQAAxkBAAIBzGoHpvUmsyZ-Zz_xHyvvqlw64NCNAAJMHAACe6ZRU0dTNQ_RrWAfOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBy2oHpvXCZ5xmcrxzkvMGNCHmOe1cAAJHHAACe6ZRU-jk1AZg4phNOwQ"
+              ]
+            },
+            "Chromosomes Abnormalities": {
+              "pdf": "BQACAgQAAxkBAAIBz2oHpvU8hMiMn8Suzgsb53SHhkfPAAJTHAACe6ZRU3wdA6gV7iGtOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIBzmoHpvV5Y3stMzanT0qiAeQtLw2qAAJIHAACe6ZRU-zSS8nLcrKIOwQ"
+              ]
+            },
+            "Connective Tissue": {
+              "pdf": "BQACAgQAAxkBAAIB0moHpvXkHbZpG0zJF-lymMRcDlc6AAKdHAACI6OBU1QEhE7YeWm4OwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIB0WoHpvU7U9V2NobeiH7wPDajvM0WAAKcHAACI6OBU_GpRGMFJdPSOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Connective Tissue, Blood Vessels & Genetics": {
+              "pdf": "BQACAgQAAxkBAAIB2GoHpvVcuqUM_DmKZ5wJj7oHJx-mAAKyGgACNhq4U2aTN-_iOuChOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAIB1GoHpvU0T8LtN3wXKxMQA_HLKuVxAAKlHQACI6OBU4ZkINK25cl5OwQ"
+              ]
+            }
+          }
+        },
+        "Anatomy": {
+          "📖 Lectures": {},
+          "🔬 Labs": {}
+        },
+        "Family": {
+          "📖 Lectures": {
+            "Vaccination in PHC": {
+              "pdf": "BQACAgQAAxkBAAICNmoHp2bRmaCaLhvMVbaRATSfDynSAAIfGAAC960AAVDf2phVuiTCkjsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAICNWoHp2Zkcjz1vNksTIbaOrjZ-ywEAAJMGwACwc35UviDMuxLsHF2OwQ"
+              ]
+            },
+            "Hepatitis in PHC": {
+              "pdf": "BQACAgQAAxkBAAICOWoHp2Ys2eoE4dUbwafGSzBcjzOMAAJ6HwAC82oAAVP8DGGwXNHmGDsE",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAICOGoHp2Y5HwKzC15QKBRsU-f-2XsMAAJNGwACwc35UnAzFHBZ7IjEOwQ"
+              ]
+            }
+          },
+          "🔬 Labs": {}
+        }
+      },
+      "Block 6 - Renal": {
+        "Pathology": {
+          "📖 Lectures": {
+            "Nephrotic Syndrome": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Nephritic Syndrome": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "UTI & Stones": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Kidney Tumours": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Nephritic Syndrome Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "UTI & Kidney Stones Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Tumours Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Biochemistry": {
+          "📖 Lectures": {
+            "Urea Cycle": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Metabolism of Amino Acids": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Acid-Base Balance": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Urine Analysis Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Kidney Function Test Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Physiology": {
+          "📖 Lectures": {
+            "Introduction to Renal": {
+              "pdf": "BQACAgQAAxkBAAMOageXdqbasYNhJfwqu8zchTXN3YEAApkeAAIFITFQZnJt7ESqU2M7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAAMDageRshhS4bx72RY6jlYIXxLYFZYAAiwcAAKLpzBQVFdn1lmfNEY7BA"
+              ]
+            },
+            "Tubular Function": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Acid-Base Balance": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Kidney Function Test Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Pharmacology": {
+          "📖 Lectures": {
+            "Diuretics": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Renal Failure": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Kidney & Drugs Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Community": {
+          "📖 Lectures": {
+            "Epidemiology of Kidney Stones": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Epidemiology of Glomerulonephritis": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Epidemiology of Schistosomiasis": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Community Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Microbiology": {
+          "📖 Lectures": {
+            "Infections of Urinary System Overview": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Bacterial Causes of UTI": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Diagnosis of Infections of Urinary System Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Parasitology": {
+          "📖 Lectures": {
+            "Parasites in Urine": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Schistosoma Hematobium": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Parasitology Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Histology": {
+          "📖 Lectures": {
+            "Kidney": {
+              "pdf": "BQACAgQAAxkBAANQagebpQukBQ8mtqE1t8Mkr_18GgYAAuYbAAKLpzBQVpiqx4KHO247BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAANPagebpRsO-zYjCaANr0ONR8B9wwYAAq8dAALN1zFQf5GnFx9CDeI7BA"
+              ]
+            },
+            "Tubules": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Ureter, Bladder & Urethra": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Urinary System Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Anatomy": {
+          "📖 Lectures": {
+            "Kidney & Ureter": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Bladder & Urethra": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            },
+            "Embryology": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          },
+          "🔬 Labs": {
+            "Systemic Diseases Affecting Kidney": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        },
+        "Family": {
+          "📖 Lectures": {
+            "UTI": {
+              "pdf": "BQACAgQAAxkBAANTagebsv8Y-B17p4gcNde9lBLGBFMAArUkAALKTRlQb755qTM5wgABOwQ",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAANUagebsvU9XcKC1EiceO21w5Wz03gAArEdAALuxCFQ_1CKHaFKy-07BA"
+              ]
+            },
+            "Chronic Renal Disease": {
+              "pdf": "BQACAgQAAxkBAANWagebsp5k-279DH4CSKABC8xaAtsAArYkAALKTRlQniQZ22KUEik7BA",
+              "videos": [],
+              "audios": [
+                "CQACAgQAAxkBAANUagebsvU9XcKC1EiceO21w5Wz03gAArEdAALuxCFQ_1CKHaFKy-07BA"
+              ]
+            }
+          },
+          "🔬 Labs": {
+            "Family Prelab": {
+              "pdf": "",
+              "videos": [],
+              "audios": []
+            }
+          }
+        }
+      }
+    }
+  },
+  "Year 2": {
+    "Term 1": {
+      "Block 1": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 2": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 3": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    },
+    "Term 2": {
+      "Block 4": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 5": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 6": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    }
+  },
+  "Year 3": {
+    "Term 1": {
+      "Block 1": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 2": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 3": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    },
+    "Term 2": {
+      "Block 4": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 5": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 6": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    }
+  },
+  "Year 4": {
+    "Term 1": {
+      "Block 1": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 2": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 3": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    },
+    "Term 2": {
+      "Block 4": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 5": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 6": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    }
+  },
+  "Year 5": {
+    "Term 1": {
+      "Block 1": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 2": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 3": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    },
+    "Term 2": {
+      "Block 4": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 5": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} },
+      "Block 6": { "Pathology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Biochemistry": {"📖 Lectures": {}, "🔬 Labs": {}}, "Physiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Pharmacology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Community": {"📖 Lectures": {}, "🔬 Labs": {}}, "Microbiology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Parasitology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Histology": {"📖 Lectures": {}, "🔬 Labs": {}}, "Anatomy": {"📖 Lectures": {}, "🔬 Labs": {}}, "Family": {"📖 Lectures": {}, "🔬 Labs": {}} }
+    }
+  }
+}
